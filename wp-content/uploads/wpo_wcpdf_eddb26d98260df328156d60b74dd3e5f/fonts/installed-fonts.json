@@ -1,0 +1,26 @@
+{
+    "open sans": {
+        "normal": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/OpenSans-Normal",
+        "bold": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/OpenSans-Bold",
+        "italic": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/OpenSans-Italic",
+        "bold_italic": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/OpenSans-BoldItalic"
+    },
+    "segoe": {
+        "normal": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/Segoe-Normal",
+        "bold": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/Segoe-Bold",
+        "italic": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/Segoe-Italic",
+        "bold_italic": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/Segoe-BoldItalic"
+    },
+    "roboto slab": {
+        "normal": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/RobotoSlab-Normal",
+        "bold": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/RobotoSlab-Bold",
+        "italic": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/RobotoSlab-Italic",
+        "bold_italic": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/RobotoSlab-BoldItalic"
+    },
+    "currencies": {
+        "normal": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/currencies",
+        "bold": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/currencies",
+        "italic": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/currencies",
+        "bold_italic": "\/Users\/panpan\/Local Sites\/365dad\/app\/public\/wp-content\/uploads\/wpo_wcpdf_eddb26d98260df328156d60b74dd3e5f\/fonts\/currencies"
+    }
+}
